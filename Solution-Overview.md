@@ -1,6 +1,3 @@
-
-# Solution overview
-
 Building Access App Template is created using the Power Apps platform which leverages services such as Power Apps, Power Automate and connectors such as SharePoint List, Office 365 Users, Office 365 groups and Microsoft Teams.
 
 **Power App**
