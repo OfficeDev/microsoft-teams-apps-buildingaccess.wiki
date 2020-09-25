@@ -21,7 +21,9 @@ Executives and facility managers can use the **included Power BI
 dashboard to gather insights** needed for planning purposes.
 
 [[/Images/BA_Admin.png|Admin app]]
+
 [[/Images/BA_Access.png|Access app]]
+
 [[/Images/BA_Security.png|Security app]]
 
 The solution is suite of **three** **apps** - **Building Access** app
@@ -67,3 +69,13 @@ Please check the [detailed deployment guide](https://github.com/OfficeDev/micros
 -   Configuring the App settings and creating initial content
 -   Deploying the App to Teams
 -   Configuring the PowerBI Dashboard
+
+ - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Solution-overview)
+
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Data-stores)
+
+- Deploying the app
+
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Deployment-guide)
+
+     - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Troubleshooting)
