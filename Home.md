@@ -20,7 +20,9 @@ workspace after providing self-attestation on key health questions**.
 Executives and facility managers can use the **included Power BI
 dashboard to gather insights** needed for planning purposes.
 
-<!-- a normal html comment ![A screenshot of the Building Access Home Screen](.//media/image1.png)  -->
+[[/Images/BA_Admin.png|Admin app]]
+[[/Images/BA_Access.png|Access app]]
+[[/Images/BA_Security.png|Security app]]
 
 The solution is suite of **three** **apps** - **Building Access** app
 for employees and managers, **Building Admin** app for facilities teams
@@ -29,7 +31,7 @@ needs of multiple personas.
 
  
 
-<!-- ![A screenshot of the various personas supported by the App](.//media/image2.jpeg)  -->
+[[/Images/BA_Personas.png|App business personas]]
 
  
 
@@ -55,7 +57,7 @@ Here are a few key features:
 
 -   Facilities teams can use the Power BI dashboard to check current and projected occupancy levels and use the contact tracing report to identify people that were present at the same time and in the same building as another individual
 
-Please check the [detailed deployment guide](ToDo) that walks through the steps for deploying the app in your environment. The instructions cover:
+Please check the [detailed deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Deployment-guide) that walks through the steps for deploying the app in your environment. The instructions cover:
 
 -   Creating a location for your data
 -   Running a Power Automate to create the SharePoint lists
