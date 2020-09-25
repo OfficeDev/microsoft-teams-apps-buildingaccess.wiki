@@ -7,7 +7,8 @@ During the first time sign-in, the user will be asked to provide consent to acce
 
 **Architecture Model**
 
- ![Architecture diagram](/Wiki/Images/Architecture_Diagram.png)
+ 
+[[/Images/Architecture_Diagram.PNG|Architecture diagram]]
 
 **Connectors**
 
