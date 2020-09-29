@@ -17,6 +17,7 @@ The app uses the following data stores:
 |BookingAdvanceErrorMessage|Single line of text|This is the message that appears if a requestor selects a date which is greater than x days in the future as specified in the BookingAdvance field.|
 |AdminTeamsID|Single line of text|This is the ID of the Admin team’s Microsoft Team. The Admin team receives approval adaptive card in the channel configured below if manager information is not configured for requestor in Active Directory.|
 |AdminTeamChannelID|Single line of text|This is the ID of the Admin team’s Microsoft Team’s channel. This channel receives approval adaptive card if manager information is not configured for requestor in Active Directory.|
+|SelectAlternateApprover|Yes/No|If enabled, this allows users to select alternate approver for building access.|
 
 2.  **BAR_Buildings** – Includes information about building name, address,total number of seats in the building, etc.
 
@@ -47,7 +48,6 @@ The app uses the following data stores:
 | Name of Column | Type | Comment |
 |--|--|--|
 |Title |Single line of text |Name of the time slot|
-|TimeRange|Single line of text|Duration of the time slot|
 
 5. **BAR_KeyQuestionAnswers** – This list stores user responses to the key questions.
  
@@ -112,11 +112,11 @@ The app uses the following data stores:
 
 # Flows
 
-- BARCreateRequest: This flow is called from within the Building Access app. This creates the building reservation request in the SharePoint list. The flow passes the context information back to the Building Access app.
+- BARCreateRequest: This flow is invoked from within the Building Access app. This creates the building access request in the corresponding SharePoint list. The flow passes the context information back to the app.
 
-- BARNotifyApprover: Sends an adaptive card to the approver in Teams.
+- BARNotifyApprover: Notifies the approver of submission of a access request through an adaptive card in Teams.
 
-- BARCalenderReservation: Creates calendar reservation for requested dates in Teams.
+- BARCalenderReservation: Creates calendar reservation for the approved dates in Outlook and Teams.
 
 # Office 365 Users
 
