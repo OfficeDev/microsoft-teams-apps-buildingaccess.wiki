@@ -22,7 +22,7 @@ To support the current updates. Please manually add the following columns to the
 
 Please manually add the following SharePoint List:-
 
-1. **BAR_TimeSlot** list
+1. **BAR_TimeSlots** list
 
 | Column Name | Type |
 | -- | -- |
