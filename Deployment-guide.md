@@ -4,7 +4,6 @@ To begin, you will need:
 
 - Power Apps Studio
 - Power Automate
-- [Office 365 Groups connector](https://docs.microsoft.com/en-us/connectors/office365groups/)
 - A valid SharePoint Online license and permission to create lists and store data
 - A copy of the Building Access app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/tree/master/Deployment/Power%20App)
 
@@ -373,6 +372,11 @@ This flow is called from within the Building Access app. This creates the buildi
 
 [[/Images/BARDeployment46.png|Edit BARCalendarReservation Power Automate]]
 
+* Set the Source and Destination time zone according to local time zone in Convert time zone, Convert time zone 2 and Calender event (V4) steps.
+
+[[/Images/BARTimeZone.png|Set timezone]]
+
+
 * Select Save.
 
 # Step 6: Import and Set-up the Building Admin app
@@ -585,13 +589,18 @@ Deploying the Building Access App to Microsoft Teams is an easy way to promote a
 
 * Once the app has been downloaded from your Power Apps homepage as a zip file, open Microsoft Teams and navigate to the app store.
 
-* Use the "Upload a custom app" function at the bottom-left. If you don't see Upload a custom app option it may mean that this option is disabled for your organisation. Contact you team's administrator and follow instructions in the "Notes" section below.![BARDeployment41](/Wiki/Images/BARDeployment41.png)
+* Use the "Upload a custom app" function at the bottom-left. If you don't see Upload a custom app option it may mean that this option is disabled for your organisation. Contact you team's administrator and follow instructions in the "Notes" section below.
+
+
+[[/Images/BARDeployment41.png|Edit BARCalendarReservation Power Automate]]
+
 
 * Click Upload for \[Organisation Name\].
 * Upload the zip file you downloaded from Power Apps in the prior step.
 
 
 [[/Images/BARDeployment42.png|Edit BARCalendarReservation Power Automate]]
+
 
 * Once uploaded, the app appears in the app store.
 
