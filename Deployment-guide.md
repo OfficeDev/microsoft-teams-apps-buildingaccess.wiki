@@ -5,10 +5,10 @@ To begin, you will need:
 - Power Apps Studio
 - Power Automate
 - A valid SharePoint Online license and permission to create lists and store data
-- A copy of the Building Access app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/tree/master/Deployment/Power%20App)
+- A copy of the Building Access app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/archive/main.zip)
 
 ## Package contents
-Table below lists the different components during application set up:
+Table below lists the zip packages under /Deployment folder required during application set up:
 
 | Component | Filename | Description |
 |--|--|--|
@@ -22,7 +22,7 @@ Table below lists the different components during application set up:
 | Label & messages translations | colTranslations.xlsx | Excel file containing machine translations for 44 languages for all the labels and messages used in the app.|
 
 
-# Step 1: Create SharePoint site
+## Step 1: Create SharePoint site
 
 * Sign in to https://www.office.com/, and then select SharePoint on left navigation bar.
 
@@ -46,9 +46,9 @@ Table below lists the different components during application set up:
 * Add additional owners for the site (optional).
 * Select Finish.
 
-# Step 2: Create SharePoint Lists
+## Step 2: Create SharePoint Lists
 
-The app uses multiple lists to store its data. You can use the **DeploySPLists** Power Automate, available from the downloaded package, to automatically create these lists. The Power Automate creates the required lists and fields.
+The app uses multiple lists to store its data. You can use the **DeploySPLists** Power Automate, available from the downloaded package inside Flows folder, to automatically create these lists. The Power Automate creates the required lists and fields.
 
 ### Import the SharePoint List deployment flow
 
@@ -61,27 +61,26 @@ The app uses multiple lists to store its data. You can use the **DeploySPLists**
 [[/Images/BARDeployment4.png|Import deployment flow]]
 
 
-* Add a SharePoint connection for the new flow by selecting the Select during import link and completing the form
+* Under Related resources, add a SharePoint connectionby selecting the Select during import link
 
 
 [[/Images/BARDeployment5.png|Import deployment flow]]
 
 
-* If you need to create a new SharePoint connection, select **Create new** in the **Import setup** pane.
+* If you need to create a new SharePoint connection, select **+ Create new** in the **Import setup** pane.
+ 
+ `note: a new tab/window will open to allow creating new connection keeping the existing tab open. Please do not close the existing tab.`
 * Select **New connection** on the command bar.
-
 
 [[/Images/BARDeployment6.png|Import deployment flow]]
 
-
-* Search for the SharePoint connector.
-* Choose the option to "Connect directly (cloud-services).
-* Return to the tab where the flow is being imported and select the connection you just created.
-
+* Search for the SharePoint connector and click on +.
+* Choose "Connect directly (cloud-services)"to connect to SharePoint online.
+* Return to the tab where flow is imported and select the connection you just created.
 
 [[/Images/BARDeployment7.png|Import deployment flow]]
 
-* Select Save.
+* Select Save, this will close the flyout menu.  
 * Select Import.
 
 ### Edit the SharePoint List deployment flow
@@ -89,14 +88,12 @@ The app uses multiple lists to store its data. You can use the **DeploySPLists**
 * After the import is done, go to My flows and refresh the list of flows.
 * Select the newly imported flow, DeploySPLists.
 * Select Edit on the command bar.
-* Open the Variable - Target Site for Lists card.
-* For Value, enter the URL of your SharePoint site (e.g.https://contoso.sharepoint.com/sites/BAR).
-* Open the Variable -- App name card.
+* Open the 'Variable - Target Site for Lists' step card.
+* Under Value, change the URL with your SharePoint site (e.g. https://contoso.sharepoint.com/sites/BAR).
+* Open the 'Variable - App name' card.
 * For Value, enter the name of your app; by default, the name is Building Access.
 
-
-[[/Images/BARDeployment8.png|Import deployment flow]]
-
+  [[/Images/BARDeployment8.png|Import deployment flow]]
 
 * Select Save.
 
@@ -113,14 +110,11 @@ The app uses multiple lists to store its data. You can use the **DeploySPLists**
 
 * The flow creates the following SharePoint Lists in your SharePoint site. Return to the SharePoint site you specified above and verify that they are now created by clicking on the gear icon in the top right, then Site Contents.
 
-
 [[/Images/BARDeployment10.png|Import deployment flow]]
 
-* You should see the following Document Library and Lists created.Learn more about their purpose in the table below.
- 
+* You should see the following Document Library and Lists created. Learn more about their purpose in the table below.
 
 [[/Images/BARDeployment11.png|Import deployment flow]]
-
 
 ### SharePoint Security
 SharePoint Lists should be configured using principal of least privilege. This is to ensure that the users are only given privileges that they require for seamlessly using the Apps in an intended way.
