@@ -174,7 +174,7 @@ Steps below show how to set up permissions for the BAR\_AppSettings list. Same s
 
 * Click Ok.
 
-***Note***
+***tip***
 
 - *The SharePoint site can be configured as a private site.*
 
@@ -189,8 +189,8 @@ After all SharePoint Lists have been created, you can import the app and connect
 * Sign in to [Power Apps](https://make.powerapps.com/).
 
 * Select Apps from the left navigation pane.
-* Select Import on the command bar.
-* Upload the BuildingAccess.zip file.
+* Select 'Import canvas app' on the command bar.
+* Upload the BuildingAccess.zip file - it is available under /Deployment/Power Apps
 
 
 [[/Images/BARDeployment18.png|Configure SharePoint List]]
@@ -202,8 +202,8 @@ After all SharePoint Lists have been created, you can import the app and connect
 
 ### Update the SharePoint  connections
   
-* Go back to the Apps list.
-* Select More commands (\...) for the Building Access app.
+* After successful import, go back to the Apps.
+* Select More commands (\...) for the 'Building Access' app.
 * Select Edit from the context menu.
 
 [[/Images/BARDeployment19.png|Import Power App]]
@@ -243,15 +243,14 @@ This flow is called from within the Building Access app. This creates the buildi
 * Go to https://flow.microsoft.com.
 * Select My Flows from the left navigation pane.
 * Select More commands(...) for BARCreateRequests, and then select Edit.
-* Open the INIVarSiteURL Lists card.
+* Open the INIVarSiteURL step card.
 
 
 [[/Images/BARDeployment25.png|Update BARCreateRequests Power Automate]]
 
 * For Value, enter the URL of your SharePoint site.
 
-* For any Actions that have an orange triangle, open the action and set up a connection by clicking "Add new connection".
-
+* In case if you see a warning icon, then open the action and set up a connection by clicking "Add new connection". If you do not see any warning, then move to next step. 
 
 [[/Images/BARDeployment26.png|Update BARCreateRequests Power Automate]]
 
@@ -263,7 +262,7 @@ This flow is called from within the Building Access app. This creates the buildi
 * Go to https://flow.microsoft.com.
 * Select My flows from the left navigation pane.
 * Select Import on the command bar.
-* Upload the **BARNotifyApprover.zip** package.
+* Upload the **BARNotifyApprover.zip** package - this is available under /Deployment/Flows.
 
 [[/Images/BARDeployment28.png|Import BARNotifyApprover Power Automate]]
 * Add a SharePoint connection for the new flow by selecting the Select during import link and completing the form.
@@ -293,17 +292,16 @@ This flow is called from within the Building Access app. This creates the buildi
 
 * Select Edit on the command bar.
 
-* Select the trigger "Request" card.
+* Select the trigger "Request" step card.
 
 * Change the Site Address to the URL of your SharePoint site.
 
-* Update the list name to BAR\_Requests
+* Update the List name to BAR\_Requests (tip: once you remove the list name, the existing SharePoint lists will be automatically populated, please select from the list). 
 
 
 [[/Images/BARDeployment32.png|Update BARNotifyApprover Power Automate]]
 
-* Open the Initialize Variable -varSiteUrl card.
-
+* Open the 'Initialize Variable -varSiteUrl' step card.
 
 [[/Images/BARDeployment33.png|Update BARNotifyApprover Power Automate]]
 
@@ -318,7 +316,7 @@ This flow is called from within the Building Access app. This creates the buildi
 * Go to https://flow.microsoft.com.
 * Select My flows from the left navigation pane.
 * Select Import on the command bar.
-* Upload the **BARCalendarReservation.zip** package.
+* Upload the **BARCalendarReservation.zip** package - this is available under /Deployment/Flows.
 * Add a SharePoint connection and Office 365 Outlook Connection for the new flow by selecting the Select during import link and completing the form.
 * If you need to create a new SharePoint connection, select Create new in the Import setup pane and follow the instructions as before.
 * Add a Office 365 Outlook Connection by selecting the Select during import link and completing the form.
@@ -343,14 +341,19 @@ This flow is called from within the Building Access app. This creates the buildi
 * Select Edit on the command bar.
 * Select the trigger "When an item is created or modified" card.
 * Change the Site Address to the URL of your SharePoint site.
-* Update the list name to BAR\_Requests
+* Update the List name to BAR\_Requests (please select it from the dropdown values)
 
 [[/Images/BARDeployment46.png|Edit BARCalendarReservation Power Automate]]
 
-* Set the Source and Destination time zone according to local time zone in Convert time zone, Convert time zone 2 and Calender event (V4) steps.
+* Under 'Create event (V4)' step card, 
+  - Please check if the Calendar id is blank. In case the flow generated a random string, please remove and select 'Enter custom value' from the dropdown. Once selected, select 'Outputs' under Compose section. Please make sure that the Calendar id should show Outputs as selected value.
+  - Update the Time zone field with your local time zone. 
+
+* Under 'Convert time zone' step card, update the Source time zone and Destination time zone with your local time zone.
+
+*  Under 'Convert time zone 2' step card, update the Source time zone and Destination time zone with your local time zone.
 
 [[/Images/BARTimeZone.png|Set timezone]]
-
 
 * Select Save.
 
@@ -364,7 +367,7 @@ To manage the app you imported, repeat the same steps for the admin app.
 * Select Apps from the left navigation pane.
 
 * Select Import on the command bar.
-* Upload the **BuildingAdmin.zip** package.
+* Upload the **BuildingAdmin.zip** package - this is available under /Deployment/Flows.
 
 [[/Images/BARDeployment35.png|Edit BARCalendarReservation Power Automate]]
 * Select Import.
