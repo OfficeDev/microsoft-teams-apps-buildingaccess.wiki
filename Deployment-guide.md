@@ -57,15 +57,11 @@ The app uses multiple lists to store its data. You can use the **DeploySPLists**
 * Select Import on the command bar.
 * Upload **DeploySPLists.zip** package.
 
-
 [[/Images/BARDeployment4.png|Import deployment flow]]
 
-
-* Under Related resources, add a SharePoint connectionby selecting the Select during import link
-
+* Under Related resources, add a SharePoint connection by selecting the Select during import link
 
 [[/Images/BARDeployment5.png|Import deployment flow]]
-
 
 * If you need to create a new SharePoint connection, select **+ Create new** in the **Import setup** pane.
  
@@ -99,48 +95,46 @@ The app uses multiple lists to store its data. You can use the **DeploySPLists**
 
 ### Run the SharePoint List deployment flow
 
-* Click the back arrow to return to the detail screen for the Deploy\_SPLists flow.
+* Click the back arrow to return to the detail screen for the DeploySPLists flow.
 * Select Run on the command bar.
 * Select Continue, and then select Run flow
 
 ***Note:*** 
 *You might receive an error stating that location services are required. If this occurs, allow location services to access Power Automate and refresh the page before trying again.*
 
-* Refresh the flow detail screen until the run status changes from running to Succeeded.
+* Run usually takes 30-40 seconds. Refresh the page until the run status changes from running to Succeeded.
 
-* The flow creates the following SharePoint Lists in your SharePoint site. Return to the SharePoint site you specified above and verify that they are now created by clicking on the gear icon in the top right, then Site Contents.
+* Navigate to your SharePoint site and verify below SharePoint lists created by clicking on the gear icon in the top right > Site Contents. Please check if there are 8 SharePoint Lists created (as shown in below screenshot).
 
 [[/Images/BARDeployment10.png|Import deployment flow]]
-
-* You should see the following Document Library and Lists created. Learn more about their purpose in the table below.
 
 [[/Images/BARDeployment11.png|Import deployment flow]]
 
 ### SharePoint Security
 SharePoint Lists should be configured using principal of least privilege. This is to ensure that the users are only given privileges that they require for seamlessly using the Apps in an intended way.
 
+Application supports following personas and it is important that each roles should be provided with appropriate access level - 
+
+* Admins are users who use the Building admin app and are responsible for configuring key settings and reference data for the Building Access App.
+* Users use the Building Access App. Users make reservation requests. Users are also managers who are responsible for approving the reservation requests.
+* Security are users who use the Building Security App responsible for building security and ensuring that users follow protocols by managing their entry to the building.
+
 Refer to the permission matrix below to ensure users have right level of access to the SharePoint Lists.
 
 | LISTS | USERS | ADMIN | SECURITY |
 |------------------------|------------|------------|-----------|
-| BAR_AppSettings | Read | Read,Edit | Read |
-| BAR_TimeSlots | Read | Read,Edit | Read |
-| BAR_Buildings | Read | Read,Edit | Read |
-| BAR_KeyQuestionAnswers | Read,Edit | Read,Edit | Read,Edit |
+| BAR_AppSettings | Read | Read, Edit | Read |
+| BAR_TimeSlots | Read | Read, Edit | Read |
+| BAR_Buildings | Read | Read, Edit | Read |
+| BAR_KeyQuestionAnswers | Read, Edit | Read, Edit | Read, Edit |
 | BAR_KeyQuestions | Read | Read, Edit | Read |
-| BAR_Requests | Read, Edit | Read, Edit | Read,Edit |
-| BAR_SafetyPrecautions | Read | Read,Edit | Read |
-| BAR_Spaces | Read | Read,Edit | Read |
-
-In the above permissions matrix:
-
-* Admins are users who use the Building admin app and are responsible for configuring key settings and reference data for the Building Access App.
-* Users use the Building Access App. Users make reservation requests. Users are also managers who are responsible for approving the reservation requests.
-* Security are users who use the Building Security App. They are responsible for building security and ensuring that users follow protocols by managing their entry to the building.
+| BAR_Requests | Read, Edit | Read, Edit | Read, Edit |
+| BAR_SafetyPrecautions | Read | Read, Edit | Read |
+| BAR_Spaces | Read | Read, Edit | Read |
 
 ***Note***
 
-- Currently SharePoint site has been configured as Public. This means all users in your organisation are members of the site.
+- Currently SharePoint site has been configured as Public. This means all users in your organization are members of the site.
 
 - Admins should be configured as owners of the site.
 
@@ -150,31 +144,19 @@ Steps below show how to set up permissions for the BAR\_AppSettings list. Same s
 
 * Navigate to the SharePoint site.
 
-
 * Click on the gear icon on top right and then click Site Contents.
 
-  
-
 [[/Images/BARDeployment12.png|Configure SharePoint List]]
-
-
   
 * Click Show Actions icon and then select Settings
 
-
 [[/Images/BARDeployment13.png|Configure SharePoint List]]
-
  
 * In the Permissions and Management section, click Permissions for this List
 
-
-
 [[/Images/BARDeployment14.png|Configure SharePoint List]]
 
-
 * On the top left corner Click Stop Inheriting Permissions.
-
-
 
 [[/Images/BARDeployment15.png|Configure SharePoint List]]
 
@@ -184,11 +166,9 @@ Steps below show how to set up permissions for the BAR\_AppSettings list. Same s
 
 * Select Edit User Permissions
 
-
 [[/Images/BARDeployment16.png|Configure SharePoint List]]
 
 * Uncheck Edit and check Read.
-
 
 [[/Images/BARDeployment17.png|Configure SharePoint List]]
 
@@ -200,7 +180,7 @@ Steps below show how to set up permissions for the BAR\_AppSettings list. Same s
 
 - If site is configured as private, it is important that list permission matrix is followed.
 
-# Step 3: Import and Set-up the Building Access app
+## Step 3: Import and Set-up the Building Access app
 
 After all SharePoint Lists have been created, you can import the app and connect it to your new data sources.
 
@@ -277,7 +257,7 @@ This flow is called from within the Building Access app. This creates the buildi
 
 * Select Save.
 
-# Step 4: Import and set up the BARNotifyApprover Power Automate
+## Step 4: Import and set up the BARNotifyApprover Power Automate
 
 ### Import the BARNotifyApprover Power Automate
 * Go to https://flow.microsoft.com.
@@ -310,6 +290,7 @@ This flow is called from within the Building Access app. This creates the buildi
 * After the import is done, go to My flows and refresh the list of flows.
 
 * Select the newly imported flow, BARNotifyApprover
+
 * Select Edit on the command bar.
 
 * Select the trigger "Request" card.
@@ -330,7 +311,7 @@ This flow is called from within the Building Access app. This creates the buildi
 
 * Select Save.
 
-# Step 5: Import and set up the BARCalendarReservation Power Automate
+## Step 5: Import and set up the BARCalendarReservation Power Automate
 
 ###  Import the BARCalendarReservation flow
 
@@ -373,7 +354,7 @@ This flow is called from within the Building Access app. This creates the buildi
 
 * Select Save.
 
-# Step 6: Import and Set-up the Building Admin app
+## Step 6: Import and Set-up the Building Admin app
 
 ### Import the app
 To manage the app you imported, repeat the same steps for the admin app.
@@ -419,7 +400,7 @@ To manage the app you imported, repeat the same steps for the admin app.
 
 * From the File menu, select Save, and then select Publish.
 
-# Step 7: Import and Set-up the Building Security app
+## Step 7: Import and Set-up the Building Security app
 
 ### Import the app
 
@@ -457,23 +438,19 @@ To manage the app you imported, repeat the same steps for the admin app.
 
 * Copy and paste the URL to your SharePoint site in the text field, and then select Connect.
 
-
-
 [[/Images/BARDeployment23.png|Edit BARCalendarReservation Power Automate]]
 
 * Select all the SharePoint Lists and libraries, and then select Connect.
-
 
 [[/Images/BARDeployment24.png|Edit BARCalendarReservation Power Automate]]
 
 * Select Save, and then select Publish.
 
-# Step 8: Set up an Admin Team
+## Step 8: Set up an Admin Team
 
 It is important that you set up an admin team to centrally manage admin tasks like, configuring key settings and reference data, approving building access requests.
-
  
-Building access requests are approved or rejected by requestor's manager as defined in the Active directory. There might be instances where an organisation's active directory doesn't hold this information for user. In this case, Admin team will be responsible for approving or rejecting building access requests.
+Building access requests are approved or rejected by requestor's manager as defined in the Active directory. There might be instances where an organization's active directory doesn't hold this information for user. In this case, Admin team will be responsible for approving or rejecting building access requests.
 
  
 Set up an Admin team following instructions in this [article](https://support.microsoft.com/en-ie/office/create-a-team-from-scratch-174adf5f-846b-4780-b765-de1a0a737e2b?ui=en-us&rs=en-ie&ad=ie). It is recommended that you create a channel to manage building access requests. To create a channel with your newly created admin team, follow instruction in this [article](https://support.microsoft.com/en-gb/office/create-a-channel-in-teams-fda0b75e-5b90-4fb8-8857-7e102b014525?ui=en-us&rs=en-gb&ad=gb).
@@ -485,7 +462,7 @@ Set up an Admin team following instructions in this [article](https://support.mi
 
 - Generally, users using the Building Admin App and owners of the SharePoint site should be part of this team.
 
-###Create initial content for the app
+### Create initial content for the app
 
 
 At this point, you've successfully imported both the Building Access App, Building Admin app and Building Security App. You can now start creating the initial content. To start, open the Building Admin app.
@@ -541,7 +518,7 @@ Complete all the fields as shown in the following table, and then select Save.
 
 [[/Images/BARChannelId2.png|Edit BARCalendarReservation Power Automate]]
 
-# Step 9: Sharing Power Apps
+## Step 9: Sharing Power Apps
 
 You need to share your Power Apps with relevant users in order to make the apps available to use. For guidance on sharing a canvas app, refer to this [article.](https://docs.microsoft.com/en-us/powerapps/maker/canvas-apps/share-app)
 
@@ -553,7 +530,7 @@ It is important that you share the apps with right users. As an example,
 
 * Building Security can be shared with security personnel, who are responsible for managing entry to a building.
 
-# Step 10: Deploying Building Access App to Microsoft Teams
+## Step 10: Deploying Building Access App to Microsoft Teams
 
 Deploying the Building Access App to Microsoft Teams is an easy way to promote adoption, centralize discussions, and amplify information across the organization. Microsoft Teams Admins, as well as end-users, can add this app to Microsoft Teams, albeit with slightly different steps. Once you have downloaded the app following the written or video instructions above, the steps below walk through the process to deploy it to Microsoft Teams.
 
@@ -660,7 +637,7 @@ Follow the steps below to configure the Power BI report.
 
 * Once you are signed in, a message appears "You are currently signed in", Click Save.
 
-* Click ok on Edit permissions dialog.
+* Click Ok on Edit permissions dialog.
 
 * Click Close in the Data Source settings dialog.
 
