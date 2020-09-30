@@ -1,4 +1,4 @@
-Building Access App Template is created using the Power Apps platform which leverages services such as Power Apps, Power Automate, and connectors such as SharePoint List, Office 365 Users, Office 365 groups, and Microsoft Teams.
+Building Access App Template is created using the Power Apps platform which leverages services such as Power Apps, Power Automate, and connectors such as SharePoint List, Office 365 Users, and Microsoft Teams.
 
 **Power App**
 
@@ -16,7 +16,6 @@ Building Access App Template is using the following connectors:
 
 - SharePoint to save and read data from a SharePoint list.
 - Office 365 Users to read the user's profile information.
-- Office 365 Groups to read user's owned groups.
 - Microsoft Teams to get channel Id of the selected team.
 - Power Automate flows to send proactive adaptive card notifications to Microsoft Teams and create an Outlook calendar reservation for the user once an access request is approved.
 
