@@ -19,7 +19,7 @@ Below are certain issues that are common to Power Apps app templates:
     - **Fix:** Try entering a new SharePoint site URL
 
 **Didn’t find your problem here?**
-<p>Please, report the issue <a href="https://github.com/OfficeDev/issues/new">here</a></p>
+<p>Please, report the issue <a href="https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/issues/new">here</a></p>
 
 
 

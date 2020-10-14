@@ -497,7 +497,7 @@ Complete all the fields as shown in the following table, and then select Save.
 * Copy the team's link and paste in a text editor like notepad.
 
 
-[[/Images/BARTeamID1.png|Edit BARCalendarReservation Power Automate]]
+[[/Images/BARTeamID1.PNG|Edit BARCalendarReservation Power Automate]]
 
 * The link is in the format
 
