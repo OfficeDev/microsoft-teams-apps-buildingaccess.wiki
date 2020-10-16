@@ -1,3 +1,5 @@
+If you already have a working instance of the v1 app in your tenant, please follow the steps to [migrate](#Migration-steps) from the older version to the current version. If not, please go through the steps outlined below for a fresh deployment.
+
 **Prerequisites**
 
 To begin, you will need:
@@ -180,7 +182,7 @@ Steps below show how to set up permissions for the BAR\_AppSettings list. Same s
 
 - If site is configured as private, it is important that list permission matrix is followed.
 
-## Step 3: Import and Set-up the Building Access app
+## Step 3: Import and Set up the Building Access app
 
 After all SharePoint Lists have been created, you can import the app and connect it to your new data sources.
 
@@ -649,3 +651,9 @@ Follow the steps below to configure the Power BI report.
 * Click Close & Apply.
 
 * The Power BI report should update with new data.
+
+## Migration Steps
+
+1. Refer the [Change log](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Change-log) and manually create new columns and SharePoint lists as outlined in the document
+2. Please turn off BARNotifyApprover Power Automate flow which you imported as a part of the existing app
+3. Follow the Deployment guide from Step 3 to Step 10 (Ignore Step 8 using your already configured Admin team)
