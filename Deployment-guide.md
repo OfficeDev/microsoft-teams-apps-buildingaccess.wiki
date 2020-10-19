@@ -654,6 +654,6 @@ Follow the steps below to configure the Power BI report.
 
 ## Migration Steps
 
-1. Refer the [Change log](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Change-log) and manually create new columns and SharePoint lists as outlined in the document
+1. Refer the [Change log](https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Change-log) and manually create new columns for SharePoint lists (BAR_Requests, BAR_AppSettings, BAR_Buildings) as outlined in the document. Also create a new SP List called BAR_TimeSlots
 2. Please turn off BARNotifyApprover Power Automate flow which you imported as a part of the existing app
 3. Follow the Deployment guide from Step 3 to Step 10 (Ignore Step 8 using your already configured Admin team)
