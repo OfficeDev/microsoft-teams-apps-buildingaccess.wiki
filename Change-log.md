@@ -56,11 +56,7 @@ Please manually add the following SharePoint List:-
 
 This is a new flow that needs to be created. The flow is used to create Calendar reservation for requested dates in Outlook Calendar.
 
-### DeploySPLists Power Automate
-
-Power Automate now adds three new columns to the SharePoint list, i.e. RequestorGuid, ApproverGuid, SecurityApproverGuid.
-
-
+### Translations file
 Please manually add the following columns to the existing translations file. We have included the values for each of these columns for the default locale. Please add a new row with values for each unique language translation.
 
 1. Add a new tab and name it 'UserNew' and add the following columns to it.
