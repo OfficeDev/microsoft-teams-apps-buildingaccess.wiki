@@ -191,3 +191,5 @@ Please manually add the following columns to the existing translations file. We 
 | ResourceUrlLabel | Link |
 | spaceCapacityLabel | Capacity of space |
 | safetyPrecautionDraftMsg23 | Safety precautions successfuly published |
+
+**COLUMN NAMES SHOULD MATCH THE COLUMN NAMES DEFINED ABOVE FOR UPDATES TO THE SHAREPOINT LIST AND TRANSLATIONS FILE**
