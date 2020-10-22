@@ -483,13 +483,16 @@ Complete all the fields as shown in the following table, and then select Save.
 
 | Field name | Logical name in SharePoint | Purpose | Example |
 |--------------------------------------------------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
-| Limit requests to X Days in future | BookingAdvance | This setting defines number of days from today in future the request to access the building can be made. | 14 |
-| Admin Team ID | AdminTeamID | This is the team ID where the approval adaptive card is sent if the requestor does not have a manager assigned in Active Directory | 9cd94000-09ce-472d-976f-0a080f3a071c |
-| Admin Team Channel ID | AdminTeamChannelID | This is the channel within the Admin team where the approval adaptive card is sent if the requestor does not have a manager assigned in Active Directory | 19%3a175691a3520d4e43a86 81457b687823a%40thread.tacv2 |
-| Show inline approval buttons on approvals | EnableInlineApprovals | This setting enables managers to approve individual requests from the Building Access app | Yes/No |
-| Enable Safety Precautions Feature | SafetyPrecautions | This setting enables/disables safety precaution feature on the Building Access App | Yes/No |
-| Require Key Question completion before creating reservations | KeyQuestions | This setting makes it mandatory for requestors to answer Key eligibility questions before requesting access to a building | Yes/No |
-| Key Questions failure message | KeyQuestionsFailMessage | This is the message that appears if a requestor has answered “Yes” to any of the Key Eligibility Questions | Sorry at this time you do not qualify. |
+| Maximum days in advance requests can be made | BookingAdvance | This setting defines number of days from today in future the request to access the building can be made. | 14 |
+| Error message for requests | BookingAdvanceErrorMessage | This setting defines the error message that will be shown to users when they select a date that is beyond the maximum days in advance till when a booking request can be made | You can only book for 14 days in advance. |
+| Building admin team | AdminTeamsID | This is the team ID where the approval adaptive card is sent if the requestor does not have a manager assigned in Active Directory | 9cd94000-09ce-472d-976f-0a080f3a071c |
+| Building admin channel | AdminTeamChannelID | This is the channel within the Building admin team where the approval adaptive card is sent if the requestor does not have a manager assigned in Active Directory | 19:ab8136004f37495d8426232bcbfd9715@thread.tacv2 |
+| Eligibility failure message | KeyQuestionsFailMessage | This is the message that appears if a requestor has answered “Yes” to any of the Key Eligibility Questions | Sorry at this time you do not qualify. |
+| Inline buttons on approvals | EnableInlineApprovals | This setting enables managers to approve individual requests from the Building Access app | Yes/No |
+| Safety Precautions Feature | SafetyPrecautions | This setting enables/disables safety precaution feature on the Building Access App | Yes/No |
+| Eligibility confirmed prior to making access request | KeyQuestions | This setting makes it mandatory for requestors to answer Key eligibility questions before requesting access to a building | Yes/No |
+| Allow users to select alternate approver | SelectAlternateApprover | This setting allows the users the ability to select a different approver for requests. In this case the requests will be routed to the selected person for approval | Yes/No |
+
 
 **[NOTE: Retrieve Team's ID]**
 
