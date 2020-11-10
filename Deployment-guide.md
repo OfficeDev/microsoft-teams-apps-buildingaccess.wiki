@@ -348,8 +348,8 @@ This flow is called from within the Building Access app. This creates the buildi
 [[/Images/BARDeployment46.png|Edit BARCalendarReservation Power Automate]]
 
 * Under 'Create event (V4)' step card, 
-  - Please check if the Calendar id is blank. In case the flow generated a random string, please remove and select 'Enter custom value' from the dropdown. Once selected, select 'Outputs' under Compose section. Please make sure that the Calendar id should show Outputs as selected value.
-  - Update the Time zone field with your local time zone. 
+  - Please check if the Calendar id is blank. In case the flow generated a random string, please remove and select 'Enter custom value' from the dropdown. Once selected, select 'Outputs' under Compose section. Please make sure that the Calendar id should show Outputs as the selected value.
+  - Update the Time zone field with your local time zone. The time zone selected here is the time that is used to show when a request was submitted in notification cards. 
 
 * Under 'Convert time zone' step card, update the Source time zone and Destination time zone with your local time zone.
 
