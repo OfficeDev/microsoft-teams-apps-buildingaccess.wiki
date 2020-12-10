@@ -6,6 +6,8 @@ To support the current updates. Please manually add the following columns to the
 | Column Name | Type |
 | -- | -- |
 | TimeSlot| Single Line of Text |
+|IsSlotBooked|Yes/No|
+|IsRequired|Yes/No|
 
 
 2. **BAR_AppSettings** list
