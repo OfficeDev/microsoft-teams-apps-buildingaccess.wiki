@@ -97,6 +97,8 @@ The app uses the following data stores:
 |TimeSlot|Single line of text |Requested time slot|
 |ID|Number|ID of that specific row|
 |Modified|Date and time |Date timestamp at which particular row got modified|
+|IsSlotBooked|Yes/No|Flag indicating whether a particular slot is booked or not for a given day|
+|IsRequired|Yes/No|Used in addition with the IsSlotBooked field to ensure double booking is not allowed in case of Full day and any given slot for the same day|
 
 8. **BAR_SafetyPrecautions**- Collection of information that a company wants to relay to employees. This list could hold safety precautions or company news.
 
